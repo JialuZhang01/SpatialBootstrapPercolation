@@ -292,7 +292,7 @@ def Get_P_infinite(dic_status_cal):
         p_inf = 0
     else:
         largest_component = max(components, key=len) 
-        p_inf = int(len(largest_component))/1000000
+        p_inf = int(len(largest_component))/N
     return p_inf
     
         
